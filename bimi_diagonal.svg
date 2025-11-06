@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny"
+     width="512" height="512" viewBox="0 0 512 512">
+  <title>Pillar Aspect BIMI Logo (Diagonal)</title>
+  <desc>Three pillars rotated diagonally with right pillar showing a light segment.</desc>
+
+  <!-- Solid white background -->
+  <rect x="0" y="0" width="512" height="512" fill="#FFFFFF"/>
+
+  <!-- Group rotated 45 degrees around center (256,256) -->
+  <g transform="rotate(-45,256,256)">
+    <!-- Dark blue pillars -->
+    <g fill="#1E3F75">
+      <rect x="116" y="120" width="68" height="272" rx="8" ry="8"/>
+      <rect x="222" y="80" width="68" height="312" rx="8" ry="8"/>
+      <rect x="328" y="180" width="68" height="152" rx="8" ry="8"/>
+    </g>
+    <!-- Light section -->
+    <rect x="328" y="332" width="68" height="60" rx="8" ry="8" fill="#66D9D0"/>
+  </g>
+</svg>
